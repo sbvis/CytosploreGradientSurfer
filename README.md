@@ -65,3 +65,4 @@ These resources support the full development workflow: the tutorial walks throug
 - [Helping to build the largest brain atlas ever: reducing an ocean of search options to the size of a bath](https://www.medicaldelta.nl/en/news/helping-to-build-the-largest-brain-atlas-ever-we-re-reducing-an-ocean-of-search-options-to-the-size-of-a-bath)
 - [Report Medical Delta Café](https://www.medicaldelta.nl/en/news/report-medical-delta-cafe-from-biological-profiles-to-brain-atlas-the-future-of-precision-diagnostics)
 - [TU Delft and LUMC contribute to the largest brain atlas ever created](https://www.medicaldelta.nl/en/news/report-medical-delta-cafe-from-biological-profiles-to-brain-atlas-the-future-of-precision-diagnostics)
+- [Search the brain better than ever thanks to software](https://www.nrc.nl/nieuws/2026/11/19/beter-dan-ooit-het-brein-doorzoeken-dankzij-software-van-delftse-onderzoekers-a4941645)
