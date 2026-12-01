@@ -7,7 +7,7 @@
 
 Cytosplore GradientSurfer is a ManiVault view for comparing spatial gene-expression gradients across datasets. Its workflow centers on two point datasets and their embedding and cluster data, with linked views and data-preparation tools for exploring genes and cell groups.
 
-<img width="1405" height="1036" alt="gradientSurferWorkflow" src="images/gradientSurferWorkflow" />
+<img width="1405" height="1036" alt="gradientSurferWorkflow" src="images/gradientSurferWorkflow.png" />
 
 _Visualizing conserved spatial gene expression gradients with Gradient Surfer. The module provides a unified framework for comparing continuous spatial expression patterns across morphologically distinct species and datasets through an interactive swipe. The interface supports the simultaneous alignment and comparison of expression profiles for genes such as CNR1 (a) and TESPA1 (b) across human, macaque, and marmoset brain slices. For developmental studies, the system enables the identification of conserved patterns for genes such as Dlk1 (c) across multiple embryo datasets. Gradient Surfer facilitates dynamic interaction by allowing users to switch between genes, cell types, and species to view spatial expression gradients within a single interface._
 
