@@ -63,3 +63,5 @@ These resources support the full development workflow: the tutorial walks throug
 - [TU Delft and LUMC contribute to the largest brain atlas ever created: first results published](https://www.tudelft.nl/en/2026/tu-delft/tu-delft-and-lumc-contribute-to-the-largest-brain-atlas-ever-created-first-results-published-1)
 - [Medical Delta research helps navigate millions of brain cells](https://www.medicaldelta.nl/en/news/medical-delta-research-helps-navigate-millions-of-brain-cells)
 - [Helping to build the largest brain atlas ever: reducing an ocean of search options to the size of a bath](https://www.medicaldelta.nl/en/news/helping-to-build-the-largest-brain-atlas-ever-we-re-reducing-an-ocean-of-search-options-to-the-size-of-a-bath)
+- [Report Medical Delta Café](https://www.medicaldelta.nl/en/news/report-medical-delta-cafe-from-biological-profiles-to-brain-atlas-the-future-of-precision-diagnostics)
+- [TU Delft and LUMC contribute to the largest brain atlas ever created](https://www.medicaldelta.nl/en/news/report-medical-delta-cafe-from-biological-profiles-to-brain-atlas-the-future-of-precision-diagnostics)
