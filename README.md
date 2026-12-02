@@ -17,19 +17,19 @@ GradientSurfer combines project-specific components with shared ManiVault compon
 
 ### Components developed for Cytosplore GradientSurfer
 
-| Repository | Role |
-| --- | --- |
-| [GradientSurferPlugin](https://github.com/ManiVaultStudio/GradientSurferPlugin) | Main view for comparing expression data from two datasets. |
-| [GradientSurferTransformationPlugin](https://github.com/ManiVaultStudio/GradientSurferTransformationPlugin) | Prepares input data with transformations such as subsampling and normalization. |
-| [LinePlotViewPlugin](https://github.com/ManiVaultStudio/LinePlotViewPlugin) | Adds the line-chart view used to inspect expression values along a selected dimension. |
+| Repository | Role | Contributors |
+| --- | --- | :---: |
+| [GradientSurferPlugin](https://github.com/ManiVaultStudio/GradientSurferPlugin) | Main view for comparing expression data from two datasets. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/GradientSurferPlugin&columns=6)](https://github.com/ManiVaultStudio/GradientSurferPlugin/graphs/contributors) |
+| [GradientSurferTransformationPlugin](https://github.com/ManiVaultStudio/GradientSurferTransformationPlugin) | Prepares input data with transformations such as subsampling and normalization. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/GradientSurferTransformationPlugin&columns=6)](https://github.com/ManiVaultStudio/GradientSurferTransformationPlugin/graphs/contributors) |
+| [LinePlotViewPlugin](https://github.com/ManiVaultStudio/LinePlotViewPlugin) | Adds the line-chart view used to inspect expression values along a selected dimension. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/LinePlotViewPlugin&columns=6)](https://github.com/ManiVaultStudio/LinePlotViewPlugin/graphs/contributors) |
 
 ### Reused ManiVault components
 
-| Repository | Role |
-| --- | --- |
-| [ManiVault Core](https://github.com/ManiVaultStudio/core.git) | Hosts plugins and provides dataset, view, and action APIs. |
-| [Scatterplot Plugin](https://github.com/ManiVaultStudio/Scatterplot.git) | Provides linked scatterplot views for point datasets. |
-| [PcaPlugin](https://github.com/ManiVaultStudio/PcaPlugin) | Provides the PCA Analysis plugin that GradientSurfer requests at runtime to compute PCA outputs; install it to use the PCA-based workflow. |
+| Repository | Role | Contributors |
+| --- | --- | :---: |
+| [ManiVault Core](https://github.com/ManiVaultStudio/core.git) | Hosts plugins and provides dataset, view, and action APIs. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/core&columns=6)](https://github.com/ManiVaultStudio/core/graphs/contributors) |
+| [Scatterplot Plugin](https://github.com/ManiVaultStudio/Scatterplot.git) | Provides linked scatterplot views for point datasets. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/Scatterplot&columns=6)](https://github.com/ManiVaultStudio/Scatterplot/graphs/contributors) |
+| [PcaPlugin](https://github.com/ManiVaultStudio/PcaPlugin) | Provides the PCA Analysis plugin that GradientSurfer requests at runtime to compute PCA outputs; install it to use the PCA-based workflow. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/PcaPlugin&columns=6)](https://github.com/ManiVaultStudio/PcaPlugin/graphs/contributors) |
 
 ## Installers
 
