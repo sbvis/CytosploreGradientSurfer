@@ -17,7 +17,7 @@ GradientSurfer combines project-specific components with shared ManiVault compon
 
 ### Components developed for Cytosplore GradientSurfer
 
-| Repository | Role | Contributors |
+| Repository | Role | Code Contributors |
 | --- | --- | :---: |
 | [GradientSurferPlugin](https://github.com/ManiVaultStudio/GradientSurferPlugin) | Main view for comparing expression data from two datasets. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/GradientSurferPlugin&columns=6)](https://github.com/ManiVaultStudio/GradientSurferPlugin/graphs/contributors) |
 | [GradientSurferTransformationPlugin](https://github.com/ManiVaultStudio/GradientSurferTransformationPlugin) | Prepares input data with transformations such as subsampling and normalization. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/GradientSurferTransformationPlugin&columns=6)](https://github.com/ManiVaultStudio/GradientSurferTransformationPlugin/graphs/contributors) |
@@ -25,7 +25,7 @@ GradientSurfer combines project-specific components with shared ManiVault compon
 
 ### Reused ManiVault components
 
-| Repository | Role | Contributors |
+| Repository | Role | Code Contributors |
 | --- | --- | :---: |
 | [ManiVault Core](https://github.com/ManiVaultStudio/core.git) | Hosts plugins and provides dataset, view, and action APIs. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/core&columns=6)](https://github.com/ManiVaultStudio/core/graphs/contributors) |
 | [Scatterplot Plugin](https://github.com/ManiVaultStudio/Scatterplot.git) | Provides linked scatterplot views for point datasets. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/Scatterplot&columns=6)](https://github.com/ManiVaultStudio/Scatterplot/graphs/contributors) |
