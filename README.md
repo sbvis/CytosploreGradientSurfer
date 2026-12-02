@@ -17,7 +17,7 @@
 
 ## Overview
 
-Cytosplore GradientSurfer is a ManiVault view for comparing spatial gene-expression gradients across datasets. Its workflow centers on two point datasets and their embedding and cluster data, with linked views and data-preparation tools for exploring genes and cell groups.
+Cytosplore GradientSurfer supports comparing spatial gene-expression gradients across datasets. Its workflow centers on two point datasets and their embedding and cluster data, with linked views and data-preparation tools for exploring genes and cell groups.
 
 **Key capabilities:**
 
