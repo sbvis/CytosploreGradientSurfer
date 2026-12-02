@@ -96,6 +96,7 @@ These resources support the full development workflow: the tutorial walks throug
 - [GradientSurferTransformationPlugin README](https://github.com/ManiVaultStudio/GradientSurferTransformationPlugin#readme): data-preparation operations and their input requirements.
 - [LinePlotViewPlugin README](https://github.com/ManiVaultStudio/LinePlotViewPlugin#readme): line-chart view, settings, and build requirements.
 - [GradientSurfer sample projects](https://github.com/ManiVaultStudio/GradientSurferPlugin/tree/main/sample_projects): example workspaces for inspecting or running the viewer workflow.
+- [GradientSurfer blog post](https://sbvis.github.io/project_blogs/?post=gradient-surfer): system design process description.
 
 ## News coverage
 
